@@ -1,0 +1,9 @@
+services:
+  preprocess:
+    build: .
+    container_name: can_bus_preprocess
+    volumes:
+      - ./data:/app/data
+    environment:
+      - INPUT_CSV=/app/data/All_1.csv
+      - OUTPUT_CSV=/app/data/All_1_processed.csv
